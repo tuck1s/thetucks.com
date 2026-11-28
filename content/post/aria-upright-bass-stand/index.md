@@ -10,15 +10,17 @@ I recently bought a used Aria solid-wood-body electronic upright bass. Through a
 
 ![Aria SWB EUB](img/aria-swb-eub1.jpeg)
 
-Unfortunately it was missing the hip support piece, made out of tubing. Here's a picture I found online.
+Unfortunately it was missing the hip support piece. Here's a picture I found online.
 
 ![Hip stand](img/hip-support.png)
 
 Standing on its bottom spike without the hip support, the slimness of the instrument allows it to rotate freely. This is frustrating when playing. This model is long discontinued (approx 2008) and it seems no spare parts are available.
 
-I found a user manual for a similar model (in Japanese) and used an LLM to translate it, complete with the original images. I've put the English translation [here](img/Aria_SWB_Series_Manual_English.pdf). It shows a similar, but not identical hip support, and a rear-mounted stand which seems to be unavailable.
+I found a user manual for a similar model (in Japanese) and used an LLM to translate it, complete with the original images. I've put the English translation [here](img/Aria_SWB_Series_Manual_English.pdf).
 
-The side holes in my model measure just over 6mm diameter. A 1/4" jack plug is a smooth fit into the holes, which are lined with plastic material, so that suggests the tubing may be an exact 1/4" size, i.e. 6.35mm. 6mm is too small, checked by loosely fitting the shank of a drill bit. It may be possible to get some tubing of the correct diameter, and form it into a similar shape. Thin-walled tubing can buckle, so this part of the project depends on finding the right tubing or rod material in stock. Meanwhile ..
+It also shows a similar, but not identical hip support, and a rear-mounted stand (also unavailable). A rear plate on the instrument can accept screw fittings and seems to be the same as standard camera tripods (known as 1/4" 20tpi).
+
+The side holes in my model measure just over 6mm diameter, and are lined with plastic material. The shank of a 6mm drill bit is a loose fit. A 1/4" jack plug is a smooth fit, suggesting the original tubing is an exact 1/4" size, i.e. 6.35mm. I plan to look for tubing of the correct diameter, and try to form it into a similar shape. Thin-walled tubing can buckle, so rod may be better. Meanwhile ..
 
 ## Modified snare stand
 
