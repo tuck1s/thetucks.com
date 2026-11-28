@@ -20,7 +20,7 @@ I found a user manual for a similar model (in Japanese) and used an LLM to trans
 
 It also shows a similar, but not identical hip support, and a rear-mounted stand (also unavailable). A rear plate on the instrument can accept screw fittings and seems to be the same as standard camera tripods (known as 1/4" 20tpi).
 
-The side holes in my model measure just over 6mm diameter, and are lined with plastic material. The shank of a 6mm drill bit is a loose fit. A 1/4" jack plug is a smooth fit, suggesting the original tubing is an exact 1/4" size, i.e. 6.35mm. I plan to look for tubing of the correct diameter, and try to form it into a similar shape. Thin-walled tubing can buckle, so rod may be better. Meanwhile ..
+The side holes in my model measure just over 6mm diameter, and are lined with plastic material. The shank of a 6mm drill bit is a loose fit. A 1/4" jack plug is a smooth fit, suggesting the original tubing is an exact 1/4" size, i.e. 6.35mm. I plan to look for tubing of the correct diameter, and try to form it into a similar shape. Thin-walled tubing can buckle, so rod may be better. If I succeed, I'll update this article. Meanwhile ..
 
 ## Modified snare stand
 
